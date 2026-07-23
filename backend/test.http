@@ -1,0 +1,6 @@
+POST http://localhost:5000/generate-recipe
+Content-Type: application/json
+
+{
+    "ingredients": "chicken, rice, broccoli, garlic"
+}
