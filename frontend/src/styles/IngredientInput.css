@@ -1,0 +1,95 @@
+.ingredient-card {
+
+    width: 500px;
+
+    margin: 40px auto;
+
+    background: #e5f2ff;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.5);
+
+}
+
+.ingredient-card h2 {
+
+    width: 100%;
+
+    color: #3b3b3b;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+
+}
+
+.ingredient-card input {
+
+    width: 100%;
+
+    height: 48px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    margin-bottom: 15px;
+
+    padding: 0 15px;
+
+    font-size: 1rem;
+
+    outline: none;
+
+    background: white;
+
+    color: #3b3b3b;
+
+}
+
+.ingredient-card input::placeholder {
+
+    color: #a6a6a6;
+
+}
+
+.add-button {
+
+    margin-top: 10px;
+
+    background: #ffb1d9;
+
+    border: none;
+
+    border-radius: 30px;
+
+    padding: 12px 28px;
+
+    font-size: 1rem;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+.add-button:hover {
+
+    transform: scale(1.05);
+
+    opacity: .95;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+
+}
